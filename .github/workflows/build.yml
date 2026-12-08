@@ -14,7 +14,7 @@ jobs:
           java-version: 21
       - name: Build
         run: |
-          base64 -d > pharaoh-android.zip <<'END'
+          unzip -o pharaoh-android.zip
           npm i @capacitor/core @capacitor/android @capacitor-community/admob cordova-plugin-purchase
           npm i -D @capacitor/cli
           npx cap add android
